@@ -13,11 +13,10 @@
 [![GenieSeo — free beta: connect Google Search Console and GA4 to Claude, Cursor, and Codex in 60 seconds](assets/genieseo-mark-1024-filled.png)](https://seo.geniedial.in/signup)
 
 <div align="center">
-
-[![▶ Watch setup video — connect Google Search Console and GA4 to Claude in 60 seconds (free beta)](assets/genieseo-readme-poster.jpg)](https://www.canva.com/design/DAHKHC_Qoc8/KHo05lC_MV9ODlrpQZfX8Q/watch?utm_content=DAHKHC_Qoc8&utm_campaign=designshare&utm_medium=embeds&utm_source=link)
-
-**[▶ Watch the 60-second setup video](https://www.canva.com/design/DAHKHC_Qoc8/KHo05lC_MV9ODlrpQZfX8Q/watch?utm_content=DAHKHC_Qoc8&utm_campaign=designshare&utm_medium=embeds&utm_source=link)** — sign up, connect Google, paste MCP URL into Claude
-
+  <a href="https://www.canva.com/design/DAHKHC_Qoc8/KHo05lC_MV9ODlrpQZfX8Q/watch?utm_content=DAHKHC_Qoc8&utm_campaign=designshare&utm_medium=embeds&utm_source=link">
+    <img src="assets/genieseo-readme-poster.jpg" alt="Watch setup video - connect Google Search Console and GA4 to Claude in 60 seconds" width="800" style="max-width: 100%; border-radius: 12px;">
+  </a>
+  <p><strong><a href="https://www.canva.com/design/DAHKHC_Qoc8/KHo05lC_MV9ODlrpQZfX8Q/watch?utm_content=DAHKHC_Qoc8&utm_campaign=designshare&utm_medium=embeds&utm_source=link">▶ Watch the 60-second setup video</a></strong> — sign up, connect Google, paste MCP URL into Claude</p>
 </div>
 
 **Last updated:** June 11, 2026 · **Reading time:** ~18 minutes · **Skill level:** Beginner-friendly
@@ -54,11 +53,10 @@ This guide covers everything you need to connect **Google Search Console** (and 
 Prefer to watch instead of read? **Click the poster below** to watch the [GenieSeo](https://seo.geniedial.in/signup) setup video — sign up, connect Google OAuth, copy your MCP URL, paste into Claude. **Free during beta**, no credit card.
 
 <div align="center">
-
-[![▶ Play setup video — GenieSeo connects Google Search Console MCP to Claude, Cursor, or Codex](assets/genieseo-readme-poster.jpg)](https://www.canva.com/design/DAHKHC_Qoc8/KHo05lC_MV9ODlrpQZfX8Q/watch?utm_content=DAHKHC_Qoc8&utm_campaign=designshare&utm_medium=embeds&utm_source=link)
-
-**[▶ Watch setup video](https://www.canva.com/design/DAHKHC_Qoc8/KHo05lC_MV9ODlrpQZfX8Q/watch?utm_content=DAHKHC_Qoc8&utm_campaign=designshare&utm_medium=embeds&utm_source=link)** · [Open full screen](https://www.canva.com/design/DAHKHC_Qoc8/KHo05lC_MV9ODlrpQZfX8Q/watch?utm_content=DAHKHC_Qoc8&utm_campaign=designshare&utm_medium=embeds&utm_source=link)
-
+  <a href="https://www.canva.com/design/DAHKHC_Qoc8/KHo05lC_MV9ODlrpQZfX8Q/watch?utm_content=DAHKHC_Qoc8&utm_campaign=designshare&utm_medium=embeds&utm_source=link">
+    <img src="assets/genieseo-readme-poster.jpg" alt="Play setup video - GenieSeo connects Google Search Console MCP to Claude, Cursor, or Codex" width="800" style="max-width: 100%; border-radius: 12px;">
+  </a>
+  <p><strong><a href="https://www.canva.com/design/DAHKHC_Qoc8/KHo05lC_MV9ODlrpQZfX8Q/watch?utm_content=DAHKHC_Qoc8&utm_campaign=designshare&utm_medium=embeds&utm_source=link">▶ Watch setup video</a></strong> · <a href="https://www.canva.com/design/DAHKHC_Qoc8/KHo05lC_MV9ODlrpQZfX8Q/watch?utm_content=DAHKHC_Qoc8&utm_campaign=designshare&utm_medium=embeds&utm_source=link">Open full screen</a></p>
 </div>
 
 *Covers: Google sign-in → MCP URL generation → Claude Settings → Connectors → your first Search Console query.*
@@ -144,11 +142,10 @@ The only real “cost” is setup time: **~60 seconds** on [GenieSeo](https://se
 ---
 
 <div align="center">
-
-[![GenieSeo — free beta: Google Search Console + GA4 MCP for Claude, Cursor, and Codex](assets/genieseo-mark-1024-filled.png)](https://seo.geniedial.in/signup)
-
-**[GenieSeo](https://seo.geniedial.in/signup) is free during beta** — 28 tools, one MCP URL, no Python required. [Start free →](https://seo.geniedial.in/signup)
-
+  <a href="https://seo.geniedial.in/signup">
+    <img src="assets/genieseo-mark-1024-filled.png" alt="GenieSeo - free beta: Google Search Console + GA4 MCP for Claude, Cursor, and Codex" width="200" style="border-radius: 12px;">
+  </a>
+  <p><strong><a href="https://seo.geniedial.in/signup">GenieSeo is free during beta</a></strong> — 28 tools, one MCP URL, no Python required. <a href="https://seo.geniedial.in/signup">Start free →</a></p>
 </div>
 
 ---
@@ -281,11 +278,10 @@ Requires `GSC_ALLOW_DESTRUCTIVE=true`:
 **Click the image** to follow along — under two minutes from sign-up to your first Claude query.
 
 <div align="center">
-
-[![▶ Watch: paste your GenieSeo MCP URL into Claude — step-by-step setup video](assets/genieseo-readme-poster.jpg)](https://www.canva.com/design/DAHKHC_Qoc8/KHo05lC_MV9ODlrpQZfX8Q/watch?utm_content=DAHKHC_Qoc8&utm_campaign=designshare&utm_medium=embeds&utm_source=link)
-
-**[▶ Play setup video](https://www.canva.com/design/DAHKHC_Qoc8/KHo05lC_MV9ODlrpQZfX8Q/watch?utm_content=DAHKHC_Qoc8&utm_campaign=designshare&utm_medium=embeds&utm_source=link)**
-
+  <a href="https://www.canva.com/design/DAHKHC_Qoc8/KHo05lC_MV9ODlrpQZfX8Q/watch?utm_content=DAHKHC_Qoc8&utm_campaign=designshare&utm_medium=embeds&utm_source=link">
+    <img src="assets/genieseo-readme-poster.jpg" alt="Watch: paste your GenieSeo MCP URL into Claude - step-by-step setup video" width="720" style="max-width: 100%; border-radius: 10px;">
+  </a>
+  <p><strong><a href="https://www.canva.com/design/DAHKHC_Qoc8/KHo05lC_MV9ODlrpQZfX8Q/watch?utm_content=DAHKHC_Qoc8&utm_campaign=designshare&utm_medium=embeds&utm_source=link">▶ Play setup video</a></strong></p>
 </div>
 
 ### Steps
