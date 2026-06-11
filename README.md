@@ -10,7 +10,11 @@
 
 > **GenieSeo beta — free right now:** All **28 tools** (21 Search Console + 7 GA4), one personal MCP URL, works in Claude on the web, Cursor, Codex, and Antigravity. [**Start free →**](https://seo.geniedial.in/signup)
 
-[![GenieSeo — free beta: connect Google Search Console and GA4 to Claude, Cursor, and Codex in 60 seconds](assets/genieseo-mark-1024-filled.png)](https://seo.geniedial.in/signup)
+<div align="center">
+  <a href="https://seo.geniedial.in/signup">
+    <img src="assets/mcp-banner-new.jpg" alt="GenieSeo MCP - connect Google Search Console and GA4 to Claude, Cursor, and Codex" width="800" style="max-width: 100%; border-radius: 12px; margin: 16px 0;">
+  </a>
+</div>
 
 <div align="center">
   <a href="https://www.canva.com/design/DAHKHC_Qoc8/KHo05lC_MV9ODlrpQZfX8Q/watch?utm_content=DAHKHC_Qoc8&utm_campaign=designshare&utm_medium=embeds&utm_source=link">
@@ -99,6 +103,10 @@ flowchart LR
 | Manual URL Inspection one URL at a time | Batch-inspect 10 URLs in one tool call |
 | Switch between GSC and GA4 tabs | Cross-reference clicks (GSC) with conversions (GA4) in one conversation |
 | Static screenshots for stakeholders | AI generates tables, summaries, and recommendations from live data |
+
+### What you can do
+
+Connect [**GenieSeo**](https://seo.geniedial.in/signup) to Claude, Cursor, or Codex and work from **live** Search Console and GA4 data — track rankings, fix indexing, spot content opportunities, cross-reference traffic with conversions, and run SEO workflows in plain English.
 
 This is **not a chatbot product**. [GenieSeo](https://seo.geniedial.in) and self-hosted GSC MCP servers are **connectors**. The conversation stays inside Claude, Cursor, Codex, or Antigravity — your AI gains superpowers, not a new UI to learn.
 
